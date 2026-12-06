@@ -64,5 +64,152 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SightRadar Face Recognition API is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://sightradar.com
+SightRadar provides a Rekognition‑compatible face recognition service that lets developers index collections of photos and then find every image of a person from a single selfie. It supports face comparison, detection, and quality‑gating, returning confidence scores that can be thresholded. Pricing is per‑photo processed with no subscription or minimums, making it suitable for batch photo‑search, event photography, and verification use‑cases. The API is documented with OpenAPI 3.1 and uses a Bearer token for authentication.
+
+**Areas:** FaceRecognition · AI · ComputerVision · PhotoSearch · Verification · Pricing
+
+## SightRadar Face Recognition API on APIs.io
+
+Everything profiled for SightRadar Face Recognition API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sightradar-com/](https://apis.io/providers/sightradar-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [SightRadar Face Recognition API API Keys API](https://apis.io/apis/sightradar-com/sightradar-com-api-keys-api/) — Mint, list, and revoke API keys.
+- [SightRadar Face Recognition API Batch API](https://apis.io/apis/sightradar-com/sightradar-com-batch-api/) — Asynchronous bulk processing with webhook callbacks.
+- [SightRadar Face Recognition API Collections API](https://apis.io/apis/sightradar-com/sightradar-com-collections-api/) — Create and manage face collections (the registry of your indexed photos).
+- [SightRadar Face Recognition API Faces API](https://apis.io/apis/sightradar-com/sightradar-com-faces-api/) — Index, search, detect, and compare faces (billable operations).
+- [SightRadar Face Recognition API Health API](https://apis.io/apis/sightradar-com/sightradar-com-health-api/) — Liveness and readiness probes (unauthenticated).
+- [SightRadar Face Recognition API Profile API](https://apis.io/apis/sightradar-com/sightradar-com-profile-api/) — View and edit your account profile (name, organization).
+- [SightRadar Face Recognition API Selfies API](https://apis.io/apis/sightradar-com/sightradar-com-selfies-api/) — Register a single-face selfie for later search-by-id.
+- [SightRadar Face Recognition API Wallet & Usage API](https://apis.io/apis/sightradar-com/sightradar-com-wallet-usage-api/) — Check your credit balance, usage, and auto-recharge config.
+- [SightRadar Face Recognition API Webhooks API](https://apis.io/apis/sightradar-com/sightradar-com-webhooks-api/) — Register endpoints for per-photo batch results and verified deletion completion events.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Sightradar Com Webhooks](https://apis.io/asyncapis/sightradar-com/sightradar-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SightRadar Face Recognition API Agentic Access](https://apis.io/agentic-access/sightradar-com/sightradar-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Collection](https://apis.io/schemas/sightradar-com/sightradar-com-collection/)
+- [FailedBatchRetryPreview](https://apis.io/schemas/sightradar-com/sightradar-com-failed-batch-retry-preview/)
+- [FailedBatchRetryResult](https://apis.io/schemas/sightradar-com/sightradar-com-failed-batch-retry-result/)
+- [FailedBatchRetryScope](https://apis.io/schemas/sightradar-com/sightradar-com-failed-batch-retry-scope/)
+- [SelfieReplayResult](https://apis.io/schemas/sightradar-com/sightradar-com-selfie-replay-result/)
+- [SubjectDeleteResponse](https://apis.io/schemas/sightradar-com/sightradar-com-subject-delete-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sightradar Com Context](https://apis.io/jsonld/sightradar-com/sightradar-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SightRadar Face Recognition API API Rules](https://apis.io/rules/sightradar-com/sightradar-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SightRadar Face Recognition API Authentication](https://apis.io/security/sightradar-com/sightradar-com-authentication/)
+- [SightRadar Face Recognition API Domain Security](https://apis.io/security/sightradar-com/sightradar-com-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [SightRadar Face Recognition API Rate Limits](https://apis.io/rate-limits/sightradar-com/sightradar-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://sightradar.com)
+- [Documentation](https://sightradar.com/docs)
+- [Getting started](https://sightradar.com/docs/quickstart)
+- [API reference](https://sightradar.com/openapi.json)
+- [Pricing](https://sightradar.com/pricing)
+- [Sign up](https://sightradar.com/login?view=signup)
+- [Support](https://sightradar.com/contact)
+- [Changelog](https://sightradar.com/changelog)
+- [Blog](https://sightradar.com/blog)
+- [Trust centre](https://sightradar.com/trust)
+- [Terms of service](https://sightradar.com/terms)
+- [Privacy policy](https://sightradar.com/privacy)
+- [Status](https://sightradar.com/status)
+
+## API Evangelist rating
+
+**Kin Score 66.3** — strong · rubric 0.30.0 · scored 2026-12-06
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 70.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 61.4 |
+| Developer ergonomics | 71.4 |
+| Access clarity | 42.6 |
+
+**Agent readiness 49.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 21.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sightradar-com/](https://apis.io/providers/sightradar-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SightRadar Face Recognition API: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sightradar-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
